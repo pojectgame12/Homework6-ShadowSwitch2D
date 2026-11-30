@@ -4,11 +4,11 @@ using UnityEngine;
 [RequireComponent(typeof(Rigidbody2D), typeof(BoxCollider2D))]
 public sealed class PlayerController : MonoBehaviour
 {
-    private const float DeathBelowWorldY = -8f;
-    private const float GroundProbeVerticalInset = 0.06f;
-    private const float GroundProbeHorizontalSpreadFactor = 0.63f;
-    private const float GroundProbeLength = 0.20f;
-    private const float MinimumWalkableNormalY = 0.35f;
+    [SerializeField] private float DeathBelowWorldY = -8f;
+    [SerializeField] private float GroundProbeVerticalInset = 0.06f;
+    [SerializeField] private float GroundProbeHorizontalSpreadFactor = 0.63f;
+    [SerializeField] private float GroundProbeLength = 0.20f;
+    [SerializeField] private float MinimumWalkableNormalY = 0.35f;
 
     // Preserve the original serialized field names and prefab settings.
     public float moveSpeed = 5.3f;

@@ -36,7 +36,7 @@ The new platforms use sprite renderers and BoxCollider2D; decorative beacons use
 | ShadowCampaignProgress | [Campaign and practice progression](https://github.com/pojectgame12/Homework6-ShadowSwitch2D/blob/main/Assets/Scripts/ShadowCampaign/ShadowCampaignProgress.cs) |
 | ShadowTutorial | [Inspector-adjustable tutorial parameters](https://github.com/pojectgame12/Homework6-ShadowSwitch2D/blob/main/Assets/Scripts/Homework6/ShadowTutorial.cs#L8-L13) |
 
-Movement speed and jump speed can be configured through level settings; tutorial timing, movement thresholds, energy and time limits are serialized. Some layout and UI constants are still authored in code.
+Movement speed and jump speed can be configured through level settings; tutorial timing, movement thresholds, energy and time limits are serialized. Player ground-probe and death thresholds and lamp rotation/beam settings are also serialized in the Inspector. Structural constants and authored layout/UI coordinates remain in code.
 
 ## Unit tests
 Unity EditMode: **13 passed, 0 failed, 0 skipped**, according to the committed [test results](https://github.com/pojectgame12/Homework6-ShadowSwitch2D/blob/main/TestResults_20261130_230705.xml#L1-L3). Tests cover lamp alignment and energy, missing obelisk, recharge, bridge collision, campaign scene selection, session rules and tutorial progression. [Test code](https://github.com/pojectgame12/Homework6-ShadowSwitch2D/blob/main/Assets/Tests/Editor/ShadowSwitch2DTests.cs#L52-L153).

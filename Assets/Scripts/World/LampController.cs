@@ -5,17 +5,17 @@ using UnityEngine.EventSystems;
 /// <summary>Controls beam and publishes bridge state; listens to crystal pickup events.</summary>
 public sealed class LampController : MonoBehaviour
 {
-    private const float AimRotationSpeedDegreesPerSecond = 90f;
-    private const float MinimumAimDegrees = -75f;
-    private const float MaximumAimDegrees = 75f;
-    private const float MouseAimMinimumDistanceSquared = 0.1f;
-    private const float BeamLengthWorldUnits = 5f;
-    private const float BeamOffsetX = 0.15f;
-    private const float BeamOffsetY = 0.18f;
-    private const float BeamStartWidth = 0.12f;
-    private const float BeamEndWidth = 0.27f;
-    private const float BeamTailAlpha = 0.05f;
-    private const int BeamSortingOrder = 7;
+    [SerializeField] private float AimRotationSpeedDegreesPerSecond = 90f;
+    [SerializeField] private float MinimumAimDegrees = -75f;
+    [SerializeField] private float MaximumAimDegrees = 75f;
+    [SerializeField] private float MouseAimMinimumDistanceSquared = 0.1f;
+    [SerializeField] private float BeamLengthWorldUnits = 5f;
+    [SerializeField] private float BeamOffsetX = 0.15f;
+    [SerializeField] private float BeamOffsetY = 0.18f;
+    [SerializeField] private float BeamStartWidth = 0.12f;
+    [SerializeField] private float BeamEndWidth = 0.27f;
+    [SerializeField] private float BeamTailAlpha = 0.05f;
+    [SerializeField] private int BeamSortingOrder = 7;
     private const int BeamVertexCount = 2;
 
     public static LampController Instance { get; private set; }
